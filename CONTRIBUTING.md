@@ -1,7 +1,7 @@
 # Opus Clip
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Opus-Clip-Desktop-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Opus-Clip-Desktop-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Opus Clip is the #1 AI video clipping tool that turns long videos into ready-to-post viral shorts and publishes them across social platforms in one click.
